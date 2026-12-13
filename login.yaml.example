@@ -1,0 +1,11 @@
+# Copy to login.yaml and fill in local credentials.
+# login.yaml is gitignored — do not commit passwords.
+base_url: "http://localhost:3000"
+
+goals:
+  - name: "Sign in"
+    steps:
+      - { action: "fill", description: "the 'Enter Email address' input", value: "YOUR_EMAIL" }
+      - { action: "fill", description: "the 'Enter password' input", value: "YOUR_PASSWORD" }
+      - { action: "click", description: "the 'Sign in' button" }
+      - { action: "expect_text", text: "Dashboard" }

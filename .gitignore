@@ -1,0 +1,40 @@
+# Dependencies and build
+node_modules/
+dist/
+*.tsbuildinfo
+
+# Logs and OS
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+
+# Environment and secrets — never commit
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa
+id_rsa.pub
+credentials.json
+secrets.json
+secrets.yaml
+storageState.json
+*.storageState.json
+playwright/.auth/
+
+# Auth / local goal files (often contain passwords)
+login.yaml
+login.local.yaml
+demoguard.run.yaml
+demoguard.local.yaml
+*.local.yaml
+
+# Auto-generated drafts (review locally; do not treat as source of truth)
+demoguard.discovered.yaml
+
+# Run output (screenshots can include PII, session UI, emails)
+demoguard_artifacts/

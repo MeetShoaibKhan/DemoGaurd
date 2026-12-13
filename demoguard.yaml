@@ -1,0 +1,21 @@
+# Optional. --url overrides this if provided.
+base_url: "http://localhost:3000"
+
+goals:
+  - name: "Export CSV"
+    steps:
+      - { action: "click", description: "the 'Export' button in the toolbar" }
+      - { action: "expect_visible", description: "a success toast saying 'Export started'" }
+      - { action: "expect_download", filename_contains: ".csv" }
+
+  - name: "Edit profile"
+    steps:
+      - { action: "click", description: "the 'Profile' link in the sidebar" }
+      - { action: "fill", description: "the 'Display Name' input", value: "Test User" }
+      - { action: "click", description: "the 'Save' button" }
+      - { action: "expect_text", text: "Test User" }
+
+  - name: "Open settings modal"
+    steps:
+      - { action: "click", description: "the gear icon in the top-right corner" }
+      - { action: "expect_visible", description: "a modal titled 'Settings'" }

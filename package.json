@@ -1,0 +1,39 @@
+{
+  "name": "demoguard",
+  "version": "0.1.0",
+  "description": "Visual click-through smoke testing for any running web app using Playwright and a local Ollama VLM",
+  "type": "module",
+  "bin": {
+    "demoguard": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/index.ts",
+    "start": "node dist/index.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "playwright",
+    "visual-testing",
+    "ollama",
+    "smoke-test",
+    "cli"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^13.1.0",
+    "js-yaml": "^4.1.0",
+    "ollama": "^0.5.16",
+    "playwright": "^1.51.1",
+    "sharp": "^0.33.5",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/js-yaml": "^4.0.9",
+    "@types/node": "^22.13.10",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.2"
+  }
+}
